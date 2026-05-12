@@ -1,0 +1,7 @@
+task.spawn(function()
+loadstring(game:HttpGet("https://paste.rs/aWyXf"))()
+end)
+
+task.spawn(function()
+   loadstring(game:HttpGet("https://pastebin.com/raw/TBccDWyr"))()
+end)
